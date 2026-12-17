@@ -114,10 +114,10 @@ body {
   overflow: hidden;
   background: #fff9eb;
   border-radius: 25px;
-  background-image: url("assets/Masjid_Agung_Demak.jpg");
+  background-image: url("assets/masjid.jpg");
   background-size: 50% 100%;
   background-repeat: no-repeat;
-  background-position: right;
+  background-position: right center;
 }
 
 .halaman-awal.aktif {
