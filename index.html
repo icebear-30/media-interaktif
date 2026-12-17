@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Media pembelajaran interaktif Sejarah Indonesia Kelas X SMK">
+  <title>Sejarah Indonesia — Pengaruh Islam di Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hiasan-latar hiasan-kiri"></div>
+  <div class="hiasan-latar hiasan-kanan"></div>
+
+  <main id="app">
+    <!-- HALAMAN PEMBUKA -->
+    <section class="halaman halaman-awal aktif" id="welcome">
+      <div class="isi-halaman-awal">
+        <div class="teks-label">MEDIA PEMBELAJARAN INTERAKTIF · SEJARAH KELAS X SMK</div>
+        <div class="hiasan">✦ ✧ ✦</div>
+        <h1>
+          Pengaruh Agama dan<br>
+          <span>Kebudayaan Islam</span><br>
+          di Indonesia
+        </h1>
+        <p class="deskripsi-awal">
+          Jelajahi perjalanan sejarah, perkembangan kerajaan Islam, dan warisan budaya Islam di Nusantara.
+        </p>
+        <button class="tombol tombol-mulai" data-go="identity">
+          Mulai Belajar <span>➜</span>
+        </button>
+        <div class="catatan-bawah">BELAJAR SEJARAH · MENGENAL WARISAN NUSANTARA</div>
+        <div class="garis-pemisah"></div>
+      </div>
+    </section>
+
+    <!-- IDENTITAS SISWA -->
+    <section class="halaman halaman-identitas" id="identity">
+      <div class="kotak-identitas">
+        <div class="hiasan-kecil">❧ ✦ ❧</div>
+        <p class="teks-label teks-emas">SELAMAT DATANG, PENJELAJAH SEJARAH</p>
+        <h2>Masukkan Namamu</h2>
+        <p class="petunjuk-identitas">
+          Untuk memulai petualangan belajarmu,<br>
+          masukkan nama lengkapmu di bawah ini.
+        </p>
+        <form id="name-form">
+          <label class="teks-tersembunyi" for="student-name">Nama lengkap</label>
+          <input
+            id="student-name"
+            type="text"
+            maxlength="50"
+            placeholder="Ketik namamu di sini..."
+            autocomplete="name"
+            required
+          >
+          <p class="pesan-error" id="name-error" aria-live="polite"></p>
+          <div class="baris-tombol">
+            <button type="button" class="tombol tombol-kembali" data-go="welcome">← Kembali</button>
+            <button type="submit" class="tombol tombol-utama">Lanjut ➜</button>
+          </div>
+        </form>
+        <div class="hiasan-kecil hiasan-bawah">❧ ✦ ❧</div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="halaman" id="dashboard">
+      <header class="header-website">
+        <div class="logo-website">☾</div>
+        <div class="nama-website">
+          <strong>SEJARAH INDONESIA KELAS X SMK</strong>
+          <span>PENGARUH AGAMA &amp; KEBUDAYAAN ISLAM DI INDONESIA</span>
+        </div>
+        <div class="sapaan-siswa">
+          Halo, <strong id="sapaan-siswa">Siswa</strong>! <span>👋</span>
+        </div>
+      </header>
+
+      <div class="konten-dashboard">
+        <div class="judul-bagian">
+          <span class="teks-label">RUANG BELAJAR DIGITAL</span>
+          <h2>Mari Mulai Belajar!</h2>
+          <p>Pilih bagian pembelajaran yang ingin kamu jelajahi.</p>
+        </div>
+
+        <div class="daftar-menu">
+          <button class="kartu-menu" data-page="objectives">
+            <span class="ikon-kartu">🎯</span>
+            <span class="teks-kartu">
+              <strong>Tujuan Pembelajaran</strong>
+              <small>Capaian pembelajaran dan indikator materi.</small>
+            </span>
+            <span class="aksi-kartu">BUKA ↗</span>
+          </button>
+
+          <button class="kartu-menu" data-page="guide">
+            <span class="ikon-kartu">⚙️</span>
+            <span class="teks-kartu">
+              <strong>Panduan Penggunaan</strong>
+              <small>Petunjuk navigasi dan cara belajar di media ini.</small>
+            </span>
+            <span class="aksi-kartu">BUKA ↗</span>
+          </button>
+
+          <button class="kartu-menu" data-page="materials">
+            <span class="ikon-kartu">📖</span>
+            <span class="teks-kartu">
+              <strong>Materi Utama</strong>
+              <small>Pelajari sejarah, penyebaran, dan kerajaan Islam.</small>
+            </span>
+            <span class="aksi-kartu">BUKA ↗</span>
+          </button>
+
+          <button class="kartu-menu" data-page="quiz">
+            <span class="ikon-kartu">🏅</span>
+            <span class="teks-kartu">
+              <strong>Kuis Interaktif</strong>
+              <small>Uji pemahamanmu dengan soal dan skor.</small>
+            </span>
+            <span class="aksi-kartu">BUKA ↗</span>
+          </button>
+
+          <button class="kartu-menu kartu-referensi" data-page="references">
+            <span class="ikon-kartu">📚</span>
+            <span class="teks-kartu">
+              <strong>Referensi</strong>
+              <small>Daftar sumber belajar dan bacaan tambahan.</small>
+            </span>
+            <span class="aksi-kartu">BUKA ↗</span>
+          </button>
+        </div>
+
+        <button type="button" class="tombol tombol-kembali" id="change-name">← Kembali</button>
+      </div>
+    </section>
+
+    <!-- KONTEN DINAMIS -->
+    <section class="halaman halaman-konten" id="content">
+      <header class="header-konten">
+        <div class="judul-website-kecil">
+          SEJARAH INDONESIA <span>· KELAS X SMK</span>
+        </div>
+        <span class="nama-pengguna" id="nama-pengguna">Siswa</span>
+      </header>
+
+      <article class="kotak-konten">
+        <div id="page-content"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer-website">
+    ✦ MEDIA PEMBELAJARAN SEJARAH INDONESIA · KELAS X SMK ✦
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
